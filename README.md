@@ -32,7 +32,7 @@ streamlit run app.py
 This is an educational research demonstration, not a medical device or diagnosis. Model estimates must not guide treatment or delay clinical care. Dataset performance does not establish clinical validity.
 
 ## Developer
-Created by Prashant Mishra — meprashant302@gmail.com
+Created by Fardeen Akhtar Siddiqui — fardeenakhtar1000@gmail.com
 
 ## Gemini AI features
 Copy .env.example to .env, set GEMINI_API_KEY (from Google AI Studio), restart the app.
