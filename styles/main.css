@@ -1,0 +1,34 @@
+.stApp{background:#F6F9FE}
+h1,h2,h3{color:#0B2A5B;letter-spacing:-.01em}
+[data-testid="stSidebar"]{background:#0B2A5B}
+[data-testid="stSidebar"] p,[data-testid="stSidebar"] span{color:#fff}
+[data-testid="stSidebar"] button{justify-content:flex-start;background:transparent;border:0}
+[data-testid="stSidebar"] button[kind="primary"]{background:#1D5FD6}
+.stButton button,.stFormSubmitButton button{border-radius:6px}
+.card{background:#fff;border:1px solid #DCE6F5;border-radius:10px;padding:16px 18px;margin-bottom:12px}
+.card small{color:#5A6B85}.card b{display:block;font-size:1.45rem;color:#0B2A5B}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.15rem}
+.brand img{width:34px}
+.foot{border-top:1px solid #DCE6F5;margin-top:32px;padding-top:12px;text-align:center;color:#5A6B85;font-size:.85rem}
+
+/* top spacing */
+[data-testid="stHeader"]{background:#F6F9FE;height:3rem}
+[data-testid="stMainBlockContainer"]{padding:3.25rem 2.5rem 2rem;max-width:1200px}
+h1{padding-top:0!important;font-size:clamp(1.6rem,4vw,2.4rem)!important}
+/* sidebar: solid, visible brand, left-aligned menu */
+[data-testid="stSidebar"],[data-testid="stSidebarContent"]{background:#0B2A5B!important;opacity:1}
+[data-testid="stSidebarHeader"]{height:2.75rem;margin-bottom:0;padding-top:.5rem}
+[data-testid="stSidebar"] .brand{color:#fff}
+[data-testid="stSidebar"] button>div,[data-testid="stSidebar"] button>div>span{justify-content:flex-start!important;width:100%}
+[data-testid="stSidebar"] button [data-testid="stIconMaterial"]{width:auto}
+[data-testid="stSidebar"] button [data-testid="stMarkdownContainer"]{width:auto}
+/* inputs */
+[data-testid="stForm"] [data-testid="stVerticalBlockBorderWrapper"],[data-testid="stForm"] [data-testid="stVerticalBlock"]>[data-testid="stLayoutWrapper"]>[data-testid="stVerticalBlock"]{background:#fff;border-radius:10px}
+[data-testid="stNumberInputContainer"],div[data-baseweb="select"]>div{background:#fff!important;border:1px solid #AFC3E8!important;border-radius:8px}
+/* mobile */
+@media (max-width:640px){
+ [data-testid="stMainBlockContainer"]{padding:3.25rem 1rem 1.5rem}
+ [data-testid="stSidebar"]{box-shadow:4px 0 16px #0004}
+ [data-testid="stImage"] img{max-height:240px;object-fit:contain}
+ .card{padding:12px 14px}.card b{font-size:1.2rem}
+}

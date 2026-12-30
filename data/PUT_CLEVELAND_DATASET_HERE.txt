@@ -1,0 +1,2 @@
+Put the official UCI `processed.cleveland.data` file in this folder.
+Do not rename it unless you also change backend/data.py.
